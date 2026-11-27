@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<link rel="stylesheet" href="css/style3.css">
+<head>
+    <meta charset="UTF-8">
+    <title>4. شرح أساسيات jQuery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <a href="index.html">
+            ← العودة إلى المحاضرة النظرية
+        </a>
+    </div>
+
+    <h1>تطبيق عملي: أساسيات مكتبة jQuery</h1>
+
+    <p class="subtitle">
+        القاعدة الذهبية في jQuery:
+        <code>$(selector).action()</code>
+        — اختر العنصر ثم نفّذ عليه الحدث أو الدالة
+    </p>
+
+
+    <!-- القسم الأول: المحددات والتلاعب بالمحتوى -->
+
+    <div class="section">
+
+        <h3>
+            1. المحددات وتغيير النصوص والتنسيق
+        </h3>
+
+        <p id="demoText">
+            هذا نص تجريبي يمكن تغييره أو تنسيقه بسطر واحد في jQuery.
+        </p>
+
+        <button id="btnChangeText">
+            تغيير النص (.text)
+        </button>
+
+        <button id="btnChangeHtml">
+            إضافة وسم HTML (.html)
+        </button>
+
+        <button id="btnToggleClass" class="secondary">
+            تبديل التنسيق (.toggleClass)
+        </button>
+
+        <button id="btnCss" class="danger">
+            تغيير اللون مباشرة (.css)
+        </button>
+
+    </div>
+
+
+
+    <div class="section">
+
+        <h3>
+            2. دوال التأثيرات البصرية
+        </h3>
+
+        <button id="btnHide">إخفاء (.hide)</button>
+
+        <button id="btnShow">إظهار (.show)</button>
+
+        <button id="btnFade" class="secondary">
+            تلاشي (.fadeToggle)
+        </button>
+
+        <button id="btnSlide" class="secondary">
+            انزلاق (.slideToggle)
+        </button>
+
+        <div id="effectBox" class="box">
+            صندوق التأثيرات — راقب كيف يتفاعل مع دوال jQuery!
+        </div>
+
+    </div>
+
+
+
+    <div class="section">
+
+        <h3>
+            3. الأحداث التفاعلية مع حقول الإدخال
+        </h3>
+
+        <input
+            type="text"
+            id="liveInput"
+            placeholder="اكتب اسمك هنا..."
+        >
+
+        <p>
+            المعاينة الفورية:
+            <strong id="livePreview">---</strong>
+        </p>
+
+    </div>
+
+
+
+    <div class="section">
+
+        <h3>
+            4. إضافة وحذف العناصر ديناميكيًا
+        </h3>
+
+        <input
+            type="text"
+            id="studentItem"
+            placeholder="أدخل اسم طالب جديد..."
+        >
+
+        <button id="btnAddStudent">
+            إضافة للقائمة (.append)
+        </button>
+
+        <ul id="studentsList">
+
+            <li>
+                <span>أحمد علي</span>
+                <button class="danger delete-btn">حذف</button>
+            </li>
+
+            <li>
+                <span> نوفل الطويل</span>
+                <button class="danger delete-btn">حذف</button>
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <script src="jquery-3.7.1.min.js"></script>
+
+<script src="js/js3.js"></script>
+
+</body>
+</html>

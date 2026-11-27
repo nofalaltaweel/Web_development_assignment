@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<link rel="stylesheet" href="css/style4.css">
+<head>
+    <meta charset="UTF-8">
+    <title>3. شرح Cookies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="header">
+            <a href="index.html">← العودة إلى المحاضرة النظرية</a>
+        </div>
+
+        <h2>تطبيق Cookies: تفضيلات المستخدم بعمر زمني</h2>
+
+        <p>
+            سيتم حفظ الكوكي لمدة <strong> ثانية</strong> فقط لتجربة انتهاء الصلاحية أمام الطلاب.
+        </p>
+
+        <br>
+
+        <input type="text" id="username" placeholder="اسم المستخدم">
+
+        <select id="themeSelect">
+            <option value="light">الوضع النهاري (Light)</option>
+            <option value="dark">الوضع الليلي (Dark)</option>
+        </select>
+
+        <br>
+
+        <button onclick="savePreferences()">حفظ الكوكيز (... ثانية)</button>
+        <button onclick="showCookies()">تحديث العرض</button>
+        <button class="danger" onclick="deleteCookies()">حذف الكوكيز فورًا</button>
+        <button onclick="cookieRiskDemo()">محاكاة خطر الكوكي</button>
+
+        <br>
+
+        <h4>محتوى document.cookie الحالي:</h4>
+
+        <pre id="cookieOutput">لا توجد كوكيز محفوظة</pre>
+
+    </div>
+
+    <script src="js/js4.js"></script>
+
+</body>
+</html>
